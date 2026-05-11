@@ -1,0 +1,6 @@
+__pycache__/
+.env
+venv/
+generated_projects/
+generated_projects.zip
+memory/
